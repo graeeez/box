@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 50px;
+  margin: auto;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.rectangle {
+  margin: auto;
+  width: 200px;
+  height: 200px;
+  background: pink;
+  text-align: center;
+  border: 3px solid black;
+  padding-top: 75px;
+
+}
